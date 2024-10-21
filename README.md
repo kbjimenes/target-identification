@@ -53,7 +53,7 @@ CHEMBL 27, 28 and 31 releases were extracted and clean to get reliable data abou
 A total of 253 targets were considered  with their compound interactions. The compound descriptors used were morgan’s fingerprint (FGP), molecular properties (DSC) and the fusion of both (FUS) descriptors with a model for scaling (TCM/SCALE) data was built for DSC and FUS descriptors; as well as, a limit threshold that was lated used to test the application domain (TCM/AD). Finally, the TCM were built considering each of the three descriptors and the algorithms of decision tree (DT), gaussian naive bayes (GM), k-nearest neighbors (KNN), random forest (RF) and support vector machine (SVM).
 
 #  For more information:
-Please check the article (It will be available soon).
+Jimenes-Vargas K, Pazos A, Munteanu CR, Perez-Castillo Y, Tejera E. Prediction of compound-target interaction using several artificial intelligence algorithms and comparison with a consensus-based strategy. J Cheminform. 2024 Mar 7;16(1):27. doi: 10.1186/s13321-024-00816-1. PMID: 38449058; PMCID: PMC10919000.
 
 # Credit/Acknowledgment
 This research was supported by Universidad de las Américas & Universidad da Coruña
